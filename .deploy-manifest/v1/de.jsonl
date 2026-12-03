@@ -2036,7 +2036,7 @@
 {"path":"de/jobs-in-schweiz/suche-anasthesie-bellinzona/","hash":"6129c3a2ae2bb68dc1e827ba9a1b67a8697d89271a00b4b5177542226ce3102e"}
 {"path":"de/jobs-in-schweiz/suche-anasthesie-einsiedeln/","hash":"a1c61513588d382bfcf8ffc78d094936f929823d8855dce1dd49b8783b7b5dff"}
 {"path":"de/jobs-in-schweiz/suche-anasthesie-eoc-ente-ospedaliero-cantonale/","hash":"f1f0ab9a700ec699279ffbec5291441e43ebb288826455142ba9445faf37c021"}
-{"path":"de/jobs-in-schweiz/suche-anasthesie-fribourg/","hash":"3941922ea40e1f5d049d496b1c81fc05187aa51bcd181a59fdb36c97c121fe02"}
+{"path":"de/jobs-in-schweiz/suche-anasthesie-fribourg/","hash":"efbbe571797fab53ffd1712a1130accfce25267266858db88beb12feaa6f8d21"}
 {"path":"de/jobs-in-schweiz/suche-anasthesie-lachen/","hash":"4b3f4c1b393a36832ebb19b5bc6b0c712a9ae377d8027b7927a39d4171aaf1eb"}
 {"path":"de/jobs-in-schweiz/suche-anasthesie-liestal/","hash":"65057083fa8a3b1834c4feb6186e2ae69319dc6f468cd3aec0068cdee8474b4a"}
 {"path":"de/jobs-in-schweiz/suche-anasthesie-locarno/","hash":"dc19aa1b3bda331ece2b06fc2ce163fdb1fc7c196eec72b532b9b7fb56fec8b9"}
@@ -7282,7 +7282,7 @@
 {"path":"de/jobs-in-schweiz/suche-ausbildung-pflegefachfrau-pflegefachmann-hf-salary-switzerland/","hash":"e36fa1075a817e9b376de9bd9a533c2cbc06fe51063a215e044b45b98b6618ba"}
 {"path":"de/jobs-in-schweiz/suche-ausbildung-pflegefachfrau-pflegefachmann-hf-winterthur/","hash":"1ec1ea8c52b7f94dd0bffaa9554d4d0956d1cab5ad63280981837c3ba518066f"}
 {"path":"de/jobs-in-schweiz/suche-ausbildung-pflegefachfrau-pflegefachmann-hf-zurich/","hash":"e0d09739ef7bf90ff968ab962a18eb90efaf3866f91d559b06a6050efcce2b78"}
-{"path":"de/jobs-in-schweiz/suche-ausbildung-pflegefachfrau-pflegefachmann-hf/","hash":"e90d2943167d09b00872db17e2954b2a5af0a75159201896e16435c356cb3260"}
+{"path":"de/jobs-in-schweiz/suche-ausbildung-pflegefachfrau-pflegefachmann-hf/","hash":"4f2fc10fc88fd7cb09e34d16ead402b3ce948af47952a98c374a730bfed95e70"}
 {"path":"de/jobs-in-schweiz/suche-ausbildung-plan-les-ouates/","hash":"fbc530f18b3afdabb2b2c66e980c60f15d833bd0905a7147dbaa7e8de6f35348"}
 {"path":"de/jobs-in-schweiz/suche-ausbildung-pontresina/","hash":"9065cda7fe333b72754eeaf04b114d2bc2ea47596ad0a449e9e17930a20cdda0"}
 {"path":"de/jobs-in-schweiz/suche-ausbildung-pratteln/","hash":"2498c855950e1b1498c52ecef1238aebfdd829bca35c33485e3d7129ba31815d"}
@@ -77280,7 +77280,7 @@
 {"path":"de/jobs-in-schweiz/suche-sicherheit-glattbrugg/","hash":"1855203c40a36acbec6a72af51dd138de1f8b8047937a2f6a27b77d68fe9dd25"}
 {"path":"de/jobs-in-schweiz/suche-sicherheit-lausanne/","hash":"a0ca6f5573088dd879787d44eb7c3d894047c9feead82b4598a5d9718212cfbf"}
 {"path":"de/jobs-in-schweiz/suche-sicherheit-le-locle/","hash":"b7861c33684903d2cbddbe687004b4b44f845d813479241d3c0a1ec6b16163c4"}
-{"path":"de/jobs-in-schweiz/suche-sicherheit-locarno/","hash":"ebaa6b3c0386d8ce055ac593f1c2968495d5b3164d88f8329dd6dd0a32336262"}
+{"path":"de/jobs-in-schweiz/suche-sicherheit-locarno/","hash":"408effc34cf324939cbc909b51f9950a85b940f147ca54d7bc433cfeedaa0d1f"}
 {"path":"de/jobs-in-schweiz/suche-sicherheit-lugano/","hash":"111b0eb55b0c86f6b34696aa1664fb5f4339087c27ae90d4268aed265b3dc4df"}
 {"path":"de/jobs-in-schweiz/suche-sicherheit-marly/","hash":"cbe74bc380c1af196fc7834b523d4ab68e4b74b6f4b1bfa4bab04d04458c4bcc"}
 {"path":"de/jobs-in-schweiz/suche-sicherheit-massagno/","hash":"2687ae476289b72a3d793d4cc87d90c10603e3ac0ac156c9accfd8cec145a9be"}
@@ -98474,4 +98474,4 @@
 {"path":"de/jobs-in-schweiz/suche-transformation-schaffhausen/","hash":"25165beab10911452e71690f757aacc876fafa8a4b3a224a72f095b98ef9e6cc"}
 {"path":"de/jobs-in-schweiz/suche-verdienen-ecublens-vd/","hash":"f40f3a1bcc18f6b90772e54a78ee6c52273819f63020597f8fefb174610f8931"}
 {"path":"de/jobs-in-schweiz/suche-versicherungsberater-in-fur-die-generalagentur-zurich/","hash":"c5f8ace2af86f500eebd00233e81ff269c71b8dc4b8dc67ec15858453a865866"}
-{"type":"footer","counts":{"total":98473,"byKind":{"active-job":0,"expired-soft-landing":0,"legacy-slug-bridge":0,"previous-slugs-full-content":0,"cross-locale-reconciliation":0,"related-search-cluster":98447,"related-search-sitemap":0,"cf-hot-404-bridge":26}},"jobsSeoEmitterFingerprint":{"active-job":"770a0670820323edeaa895601eee48229587165f2af1f5dd117246da23dfa9dc","cross-locale-reconciliation":"8832ae2ed3e3b0c1da14fb73715f55b8f4d8e773349c7566f7a2705f9e53a8ee","expired-soft-landing":"9ce0077e1d4d9ef7d0e32d5a974009386e4c9488ce9e48231767869707ec411f","legacy-slug-bridge":"cce242761afadc531de5bfa8121feaf7db69fd280d832fb385c192fca6838808","previous-slugs-full-content":"760e3d476fa98a36e2ee7e9112d99f68d6d7540f064ec35f52bbc42bdb04eea4"},"renderFingerprint":{"active-job":"770a0670820323edeaa895601eee48229587165f2af1f5dd117246da23dfa9dc","expired-soft-landing":"9ce0077e1d4d9ef7d0e32d5a974009386e4c9488ce9e48231767869707ec411f","legacy-slug-bridge":"cce242761afadc531de5bfa8121feaf7db69fd280d832fb385c192fca6838808","previous-slugs-full-content":"760e3d476fa98a36e2ee7e9112d99f68d6d7540f064ec35f52bbc42bdb04eea4","cross-locale-reconciliation":"8832ae2ed3e3b0c1da14fb73715f55b8f4d8e773349c7566f7a2705f9e53a8ee"}}
+{"type":"footer","counts":{"total":98473,"byKind":{"active-job":0,"expired-soft-landing":0,"legacy-slug-bridge":0,"previous-slugs-full-content":0,"cross-locale-reconciliation":0,"related-search-cluster":98447,"related-search-sitemap":0,"cf-hot-404-bridge":26}},"jobsSeoEmitterFingerprint":{"active-job":"e476add8ee4d737f83cb1a9f3520fec4a9cae5306cc8445fec77df74a225120d","cross-locale-reconciliation":"6f79c155ff2bddb7edefac0215e4b4efc33c277487094e2ddbd5b544e282155d","expired-soft-landing":"57019f2267c3a223787d20bfed34189f81fad3e3df9646fd43244c58c27a4668","legacy-slug-bridge":"9c95bc7172b5d53530b9c07ea41d5b38462d439088451615252f2f2af7cd805d","previous-slugs-full-content":"a08c00f9da8ce03653061441549139421e3665f0e430a5452e9d629c22e4bd4b"},"renderFingerprint":{"active-job":"e476add8ee4d737f83cb1a9f3520fec4a9cae5306cc8445fec77df74a225120d","expired-soft-landing":"57019f2267c3a223787d20bfed34189f81fad3e3df9646fd43244c58c27a4668","legacy-slug-bridge":"9c95bc7172b5d53530b9c07ea41d5b38462d439088451615252f2f2af7cd805d","previous-slugs-full-content":"a08c00f9da8ce03653061441549139421e3665f0e430a5452e9d629c22e4bd4b","cross-locale-reconciliation":"6f79c155ff2bddb7edefac0215e4b4efc33c277487094e2ddbd5b544e282155d"}}
