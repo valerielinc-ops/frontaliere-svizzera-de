@@ -5590,7 +5590,7 @@
 {"path":"de/jobs-in-schweiz/suche-assistenzarzt-rennbahnklinik/","hash":"4134154f94c42f7a6068bbabb52fb8732cac6db3e2a3b13252470e6b665d9d2d"}
 {"path":"de/jobs-in-schweiz/suche-assistenzarzt-requirements/","hash":"9e1a3a7274bee4610cf078d6536d51d68ef01032fb25b7915db358fcc031db1f"}
 {"path":"de/jobs-in-schweiz/suche-assistenzarzt-riehen/","hash":"acd76f142541eadca42361b9a65fb11481f77840234698cc09416a0f3db71cf1"}
-{"path":"de/jobs-in-schweiz/suche-assistenzarzt-salary-switzerland/","hash":"012701c8e11476b6c037713425518050eb198304d3af8ab1386699aa86bfa4ef"}
+{"path":"de/jobs-in-schweiz/suche-assistenzarzt-salary-switzerland/","hash":"abfa41533b629c93c398e1ff01062afac6f7e21cac1d4b4aeed8c2d3dcb9cac8"}
 {"path":"de/jobs-in-schweiz/suche-assistenzarzt-schiers/","hash":"016972fdb43b13bd3c5b05d5b05062652bf4136a12c01d1c0687705f8b4e0cd8"}
 {"path":"de/jobs-in-schweiz/suche-assistenzarzt-schweizer-paraplegiker-zentrum-spz/","hash":"042e86d830f630d4c6bf37d728f0f6f17e1bf226e3de4c5ddf9dbb7d1f645c6e"}
 {"path":"de/jobs-in-schweiz/suche-assistenzarzt-solothurn/","hash":"b87203ad5e46903e20bda9784302e1d8ce6596f005794b4ba5483468bad7f37f"}
@@ -27024,7 +27024,7 @@
 {"path":"de/jobs-in-schweiz/suche-facharzt-fur-innere-medizin/","hash":"10e22794091f34adc3a367630bfe6c2231534b9bbe3c89c86f8a6cb29759f0fe"}
 {"path":"de/jobs-in-schweiz/suche-facharzt-fur-kinder-lancy/","hash":"e266bf72d6c76a109e4705060fe95e2c9ab58e386ba2f5199cfd9d569ca9ec5b"}
 {"path":"de/jobs-in-schweiz/suche-facharzt-fur-kinder-requirements/","hash":"db6a9d1cdb087d9aafaa269f54b36c0e883e9d940979d820d754c5bf59bed748"}
-{"path":"de/jobs-in-schweiz/suche-facharzt-fur-kinder-salary-switzerland/","hash":"1995dbc297984adf5bd4e2402ac1aa4ca0ad3b4dfc4048347384537f209ddb8b"}
+{"path":"de/jobs-in-schweiz/suche-facharzt-fur-kinder-salary-switzerland/","hash":"7912febd5141745c07c9068bf848542913f94490b2537d174df700489c22169f"}
 {"path":"de/jobs-in-schweiz/suche-facharzt-fur-kinder/","hash":"c7dfc1895373bca7b300bbe744235010311284c18ff1ac7f863b7439e67a22d4"}
 {"path":"de/jobs-in-schweiz/suche-facharzt-fur-klinische-intensivpflege-80-payerne/","hash":"e1d59cf38ace9c30e37176c38ed8365f88f3f261c15c311076d20916d05c5c6c"}
 {"path":"de/jobs-in-schweiz/suche-facharzt-fur-klinische-intensivpflege-80/","hash":"116591d3213fe64d2a12e87719454ebcf812a4938037bd77f175a4444d2f5be8"}
@@ -57776,7 +57776,7 @@
 {"path":"de/jobs-in-schweiz/suche-nachtwache-schlaflabor-epileptologie-20-vitrea-gesundheit/","hash":"a9afb4dd1a4f5d1084b01b3ab2f410e9254a9844b34458cf2ca5cd0c78df526d"}
 {"path":"de/jobs-in-schweiz/suche-nachtwache-schlaflabor-epileptologie-20/","hash":"91dc053c54120890e9036b0c81c34a7b8c32925d5f6412b0a8d4c525edeadfcf"}
 {"path":"de/jobs-in-schweiz/suche-nachtwache-tschugg/","hash":"591ec8d1855b0221367b3ced531d6c9d60c5b3ef187c21b7171f87028d305228"}
-{"path":"de/jobs-in-schweiz/suche-nachtwache/","hash":"794b0c014c39772e9b7a172774378a751e654543da97fefaab882bf548dbadec"}
+{"path":"de/jobs-in-schweiz/suche-nachtwache/","hash":"48f4d8a75d487b53645ba6ba9f12c82425184518bef84cbd76cb7c2beb146c3e"}
 {"path":"de/jobs-in-schweiz/suche-nachverfolgung-collina/","hash":"1d5be62753974fe34d976520752d843e059491f838317a5c802c0dfe0e2947ab"}
 {"path":"de/jobs-in-schweiz/suche-nachverfolgung-payerne/","hash":"97eb961d1285b6d43af4b3dd84e24419212241c6bf3df3a791ac3523218066d5"}
 {"path":"de/jobs-in-schweiz/suche-nachverfolgung-ticino/","hash":"8a93d4b37e58b8445a4c684241aaa9a9f3aa830cbbf964947237234faf1a4730"}
@@ -98474,4 +98474,4 @@
 {"path":"de/jobs-in-schweiz/suche-transformation-schaffhausen/","hash":"25165beab10911452e71690f757aacc876fafa8a4b3a224a72f095b98ef9e6cc"}
 {"path":"de/jobs-in-schweiz/suche-verdienen-ecublens-vd/","hash":"f40f3a1bcc18f6b90772e54a78ee6c52273819f63020597f8fefb174610f8931"}
 {"path":"de/jobs-in-schweiz/suche-versicherungsberater-in-fur-die-generalagentur-zurich/","hash":"c5f8ace2af86f500eebd00233e81ff269c71b8dc4b8dc67ec15858453a865866"}
-{"type":"footer","counts":{"total":98473,"byKind":{"active-job":0,"expired-soft-landing":0,"legacy-slug-bridge":0,"previous-slugs-full-content":0,"cross-locale-reconciliation":0,"related-search-cluster":98447,"related-search-sitemap":0,"cf-hot-404-bridge":26}},"jobsSeoEmitterFingerprint":{"active-job":"b677568f48672cc3be7ca2666a15dceba7bd990e7ef02fe19854fd7b1b387456","cross-locale-reconciliation":"73cdbee3c177b5dc0a645f65646a878165fa9759fc0ff756e2fcfc8684795032","expired-soft-landing":"f584a0ca98f29f18138478b2936f2c994ba7da0ab1df10dd49addd636c62162a","legacy-slug-bridge":"9443e8d31d11a71666985dc5b3d596b881ca3b85fa3e9b1b727d96162b6c9a86","previous-slugs-full-content":"6653eae694823e8e27a08368dd977ecd986d9e1d01ccad1b448cab076d317d5d"},"renderFingerprint":{"active-job":"b677568f48672cc3be7ca2666a15dceba7bd990e7ef02fe19854fd7b1b387456","expired-soft-landing":"f584a0ca98f29f18138478b2936f2c994ba7da0ab1df10dd49addd636c62162a","legacy-slug-bridge":"9443e8d31d11a71666985dc5b3d596b881ca3b85fa3e9b1b727d96162b6c9a86","previous-slugs-full-content":"6653eae694823e8e27a08368dd977ecd986d9e1d01ccad1b448cab076d317d5d","cross-locale-reconciliation":"73cdbee3c177b5dc0a645f65646a878165fa9759fc0ff756e2fcfc8684795032"}}
+{"type":"footer","counts":{"total":98473,"byKind":{"active-job":0,"expired-soft-landing":0,"legacy-slug-bridge":0,"previous-slugs-full-content":0,"cross-locale-reconciliation":0,"related-search-cluster":98447,"related-search-sitemap":0,"cf-hot-404-bridge":26}},"jobsSeoEmitterFingerprint":{"active-job":"371264d0c3ad62337fd2bcd9bf7703a9ffef6c0c67c1bb46260b177d9d67a03d","cross-locale-reconciliation":"ae83cebb69107af130609c8b14907a8e5e86b7699a630e9f429e753eab814101","expired-soft-landing":"3017eab1df5edd42276dbbf960c49483c6eabc6fe27c1b33eab372d220748a8d","legacy-slug-bridge":"a62e3dcd2a661e8705a0e4a02ef665ea798ed6ad5a7a3781f46fe9f4a8c7d770","previous-slugs-full-content":"036cdc0851c533cd8b207e4c776d6ad8fa80482331aaeb6436c096461aa8c1cd"},"renderFingerprint":{"active-job":"371264d0c3ad62337fd2bcd9bf7703a9ffef6c0c67c1bb46260b177d9d67a03d","expired-soft-landing":"3017eab1df5edd42276dbbf960c49483c6eabc6fe27c1b33eab372d220748a8d","legacy-slug-bridge":"a62e3dcd2a661e8705a0e4a02ef665ea798ed6ad5a7a3781f46fe9f4a8c7d770","previous-slugs-full-content":"036cdc0851c533cd8b207e4c776d6ad8fa80482331aaeb6436c096461aa8c1cd","cross-locale-reconciliation":"ae83cebb69107af130609c8b14907a8e5e86b7699a630e9f429e753eab814101"}}
